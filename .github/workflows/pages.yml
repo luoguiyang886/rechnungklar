@@ -1,4 +1,4 @@
-name: Deploy static site to Pages
+name: Build and deploy preview to Pages
 
 on:
   push:
@@ -22,12 +22,31 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Prepare dist from uploaded bundle
+      - name: Assemble source bundle
         run: |
-          rm -rf dist && mkdir -p dist
-          unzip -q rechnungklar-site.zip -d dist
+          cat bootstrap/chunk*.b64 | tr -d '\n' | base64 -d > site.tar.xz
+          echo "9fa22b933498537c5913aa266bb5434989ae0f3a4290ad3a371b92dad0a05343  site.tar.xz" | sha256sum -c -
+          tar -xf site.tar.xz
+          rm -rf bootstrap site.tar.xz
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install build dependencies
+        run: |
+          npm install --no-audit --no-fund
+          npm install --no-save --no-audit --no-fund @fontsource-variable/manrope @fontsource-variable/jetbrains-mono sharp
+      - name: Build site
+        run: |
+          rm -rf dist && mkdir -p dist/assets/fonts
+          cp index.html impressum.html datenschutz.html kontakt.html robots.txt sitemap.xml dist/
+          cp assets/site.css assets/favicon.svg dist/assets/
+          cp node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2 dist/assets/fonts/manrope.woff2
+          cp node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2 dist/assets/fonts/jetbrains-mono.woff2
+          npx esbuild src/app.js --bundle --minify --format=iife --outfile=dist/assets/app.js
+          npx esbuild src/exporter.js --bundle --minify --format=iife --outfile=dist/assets/exporter.js
+          node scripts/make-og.mjs
           touch dist/.nojekyll
-          ls -la dist
+          ls -lh dist dist/assets dist/assets/fonts
       - uses: actions/configure-pages@v5
         with:
           enablement: true

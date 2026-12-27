@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fbfbf8"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#1c5d45"/>
+  <g transform="translate(72,54)">
+    <rect width="42" height="42" rx="0" fill="#1c5d45"/>
+    <path d="M13 10h11l5 5v17H13z" fill="none" stroke="#fbfbf8" stroke-width="2.2"/>
+    <path d="M24 10v6h5M18 22h8M18 27h8" fill="none" stroke="#fbfbf8" stroke-width="2"/>
+    <text x="58" y="31" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#151916" letter-spacing="-0.5">rechnungklar.</text>
+  </g>
+  <line x1="72" y1="128" x2="1128" y2="128" stroke="#151916" stroke-width="1.5"/>
+  <text x="72" y="178" font-family="Courier New, monospace" font-size="15" letter-spacing="3" fill="#4b544d">KOSTENLOSER E-RECHNUNG-GENERATOR · DEUTSCHLAND</text>
+  <text x="66" y="318" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="118" font-weight="800" letter-spacing="-5" fill="#151916">E-Rechnung</text>
+  <text x="66" y="432" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="118" font-weight="800" letter-spacing="-5" fill="#1c5d45">erstellen.</text>
+  <text x="72" y="502" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="25" fill="#3f4942">ZUGFeRD-PDF/A-3 mit eingebettetem XML – direkt im Browser.</text>
+  <text x="72" y="574" font-family="Courier New, monospace" font-size="16" letter-spacing="2" fill="#1c5d45">OHNE UPLOAD · OHNE ANMELDUNG · MIT XML-EXPORT</text>
+  <g transform="translate(822,150)">
+    <rect x="0" y="0" width="306" height="412" fill="#ffffff" stroke="#151916" stroke-width="2"/>
+    <rect x="0" y="0" width="306" height="10" fill="#1c5d45"/>
+    <text x="24" y="48" font-family="Courier New, monospace" font-size="11" letter-spacing="1.5" fill="#4b544d">RECHNUNG · VORSCHAU</text>
+    <text x="282" y="48" text-anchor="end" font-family="Courier New, monospace" font-size="11" fill="#1c5d45">ZUGFeRD</text>
+    <line x1="24" y1="64" x2="282" y2="64" stroke="#d8ddd7" stroke-width="1"/>
+    <text x="24" y="100" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#151916">Muster Studio GmbH</text>
+    <text x="282" y="100" text-anchor="end" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="11" fill="#4b544d">RE-2026-0042</text>
+    <text x="24" y="124" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="11" fill="#4b544d">Beispielweg 1 · 10115 Berlin</text>
+    <line x1="24" y1="144" x2="282" y2="144" stroke="#d8ddd7" stroke-width="1"/>
+    <text x="24" y="170" font-family="Courier New, monospace" font-size="10" fill="#4b544d">RECHNUNGSEMPFÄNGER</text>
+    <text x="24" y="192" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#151916">Kunde GmbH</text>
+    <text x="282" y="192" text-anchor="end" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="11" fill="#4b544d">28.12.2026</text>
+    <rect x="24" y="220" width="258" height="26" fill="#151916"/>
+    <text x="32" y="237" font-family="Courier New, monospace" font-size="9" fill="#fbfbf8">POSITION</text>
+    <text x="274" y="237" text-anchor="end" font-family="Courier New, monospace" font-size="9" fill="#fbfbf8">BETRAG</text>
+    <text x="32" y="270" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="12" fill="#151916">Website-Design &amp; Umsetzung</text>
+    <text x="274" y="270" text-anchor="end" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="12" fill="#151916">960,00 €</text>
+    <line x1="24" y1="282" x2="282" y2="282" stroke="#d8ddd7" stroke-width="1"/>
+    <text x="32" y="302" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="12" fill="#151916">Laufende Betreuung</text>
+    <text x="274" y="302" text-anchor="end" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="12" fill="#151916">380,00 €</text>
+    <line x1="24" y1="314" x2="282" y2="314" stroke="#d8ddd7" stroke-width="1"/>
+    <text x="32" y="346" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="12" fill="#4b544d">Zwischensumme</text>
+    <text x="274" y="346" text-anchor="end" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="12" fill="#151916">1.340,00 €</text>
+    <text x="32" y="372" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#151916">Gesamtbetrag</text>
+    <text x="274" y="372" text-anchor="end" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#1c5d45">1.594,60 €</text>
+    <line x1="24" y1="388" x2="282" y2="388" stroke="#151916" stroke-width="1.5"/>
+  </g>
+</svg>
