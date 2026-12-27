@@ -19,8 +19,8 @@
     <text x="24" y="48" font-family="Courier New, monospace" font-size="11" letter-spacing="1.5" fill="#4b544d">RECHNUNG · VORSCHAU</text>
     <text x="282" y="48" text-anchor="end" font-family="Courier New, monospace" font-size="11" fill="#1c5d45">ZUGFeRD</text>
     <line x1="24" y1="64" x2="282" y2="64" stroke="#d8ddd7" stroke-width="1"/>
-    <text x="24" y="100" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#151916">Muster Studio GmbH</text>
-    <text x="282" y="100" text-anchor="end" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="11" fill="#4b544d">RE-2026-0042</text>
+    <text x="24" y="100" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#151916">Muster Studio GmbH</text>
+    <text x="282" y="100" text-anchor="end" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="10" fill="#4b544d">RE-2026-0042</text>
     <text x="24" y="124" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="11" fill="#4b544d">Beispielweg 1 · 10115 Berlin</text>
     <line x1="24" y1="144" x2="282" y2="144" stroke="#d8ddd7" stroke-width="1"/>
     <text x="24" y="170" font-family="Courier New, monospace" font-size="10" fill="#4b544d">RECHNUNGSEMPFÄNGER</text>
